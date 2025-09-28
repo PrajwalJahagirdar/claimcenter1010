@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build/Temp
+target/
+build/
+out/
+dist/
+work/
+temp/
+*.log
+
+# Guidewire caches
+modules/config/cache/
+modules/config/solr/
+
+# Archives/Binaries
+*.zip
+*.war
+*.ear
+*.jar
+*.7z
